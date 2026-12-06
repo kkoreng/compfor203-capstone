@@ -10,8 +10,4 @@
 #SBATCH --output=logs/%x-%j.out
 #SBATCH --error=logs/%x-%j.err
 
-python main.py \
-    --sizes 127 511 \
-    --queries 1000 \
-    --trials 1 \
-    --output results/pilot.csv
+python main.py --small

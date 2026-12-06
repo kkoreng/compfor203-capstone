@@ -10,8 +10,4 @@
 #SBATCH --output=logs/%x-%j.out
 #SBATCH --error=logs/%x-%j.err
 
-python main.py \
-    --sizes 255 1023 4095 16383 \
-    --queries 10000 \
-    --trials 5 \
-    --output results/benchmark.csv
+python main.py
