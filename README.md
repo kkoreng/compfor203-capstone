@@ -4,44 +4,34 @@ COMPFOR 203 - Capstone Project
 
 ## Overview
 
-This project compares the performance of binary search trees constructed using three different insertion orders: balanced, random, and sorted (skewed).
+This project compares the insertion and search performance of binary search trees constructed using balanced, random, and sorted insertion orders.
 
 ## Experimental Setup
 
 - Tree sizes: 255, 1,023, 4,095, and 16,383 nodes
 - Search queries: 10,000 per trial
 - Trials: 5 per configuration
-- Total benchmark runs: 60
 - Metrics: insertion time, search time, and average search steps
+- Platform: Great Lakes HPC (1 CPU, 1 GB memory)
 
-## Environment
+## Running the Project
+
+Create the environment:
 
 ```bash
 mamba env create -f environment.yml
 mamba activate compfor203-capstone
 ```
 
-## Testing
+Run tests and benchmarks:
 
 ```bash
 python -m pytest -v
-```
-
-## Running Locally
-
-Small benchmark:
-
-```bash
 python main.py --small
-```
-
-Full benchmark:
-
-```bash
 python main.py
 ```
 
-## Running on Great Lakes
+On Great Lakes, load the Mamba module and activate the environment, then submit the jobs:
 
 ```bash
 mkdir -p logs
@@ -49,18 +39,20 @@ sbatch pilot_job.sh
 sbatch run_job.sh
 ```
 
-## Results
+## Analysis and Results
 
-- [Benchmark results](results/benchmark.csv)
-- [Pilot results](results/pilot.csv)
-- [Resource usage](results/resource_usage.txt)
-- [SLURM accounting](results/slurm_accounting.txt)
+Generate the median results:
 
-The full benchmark was completed on Great Lakes using one CPU core and 1 GB of allocated memory.
+```bash
+python analyze.py
+```
 
-| Resource | Usage |
-|---|---:|
-| Job ID | 370852 |
-| Wall-clock time | 61 seconds |
-| CPU efficiency | 100% |
-| Memory used | 9.87 MB |
+- [Benchmark data](results/benchmark.csv)
+- [Summary](results/summary.csv)
+- [SLURM resource usage](results/resource_usage.txt)
+
+The results show that the skewed BST requires substantially more time and search steps as the tree size increases.
+
+## AI Usage and Disclosure
+
+AI assistance was used during code development, debugging, testing, benchmark setup, analysis, and README drafting.
