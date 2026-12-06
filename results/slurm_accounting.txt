@@ -1,0 +1,5 @@
+JobID             State    Elapsed  AllocCPUS   TotalCPU     MaxRSS 
+------------ ---------- ---------- ---------- ---------- ---------- 
+370852        COMPLETED   00:01:01          1  01:00.774            
+370852.batch  COMPLETED   00:01:01          1  01:00.774     10104K 
+370852.exte+  COMPLETED   00:01:01          1   00:00:00            

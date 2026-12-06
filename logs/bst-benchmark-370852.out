@@ -1,0 +1,425 @@
+Validation passed.
+Balanced total steps: 17
+Skewed total steps: 28
+
+Tree: Balanced
+Size: 255
+Trial: 1/5
+Insert time: 0.000203 s
+Search time: 0.004015 s
+Average steps: 7.02
+
+Tree: Random
+Size: 255
+Trial: 1/5
+Insert time: 0.000136 s
+Search time: 0.004888 s
+Average steps: 9.14
+
+Tree: Skewed
+Size: 255
+Trial: 1/5
+Insert time: 0.001298 s
+Search time: 0.054329 s
+Average steps: 127.79
+
+Tree: Balanced
+Size: 255
+Trial: 2/5
+Insert time: 0.000114 s
+Search time: 0.004036 s
+Average steps: 7.01
+
+Tree: Random
+Size: 255
+Trial: 2/5
+Insert time: 0.000130 s
+Search time: 0.004866 s
+Average steps: 8.94
+
+Tree: Skewed
+Size: 255
+Trial: 2/5
+Insert time: 0.001296 s
+Search time: 0.054483 s
+Average steps: 128.23
+
+Tree: Balanced
+Size: 255
+Trial: 3/5
+Insert time: 0.000107 s
+Search time: 0.004015 s
+Average steps: 7.03
+
+Tree: Random
+Size: 255
+Trial: 3/5
+Insert time: 0.000137 s
+Search time: 0.005209 s
+Average steps: 9.83
+
+Tree: Skewed
+Size: 255
+Trial: 3/5
+Insert time: 0.001293 s
+Search time: 0.054654 s
+Average steps: 128.65
+
+Tree: Balanced
+Size: 255
+Trial: 4/5
+Insert time: 0.000108 s
+Search time: 0.004003 s
+Average steps: 7.02
+
+Tree: Random
+Size: 255
+Trial: 4/5
+Insert time: 0.000128 s
+Search time: 0.004809 s
+Average steps: 8.94
+
+Tree: Skewed
+Size: 255
+Trial: 4/5
+Insert time: 0.001290 s
+Search time: 0.054521 s
+Average steps: 128.25
+
+Tree: Balanced
+Size: 255
+Trial: 5/5
+Insert time: 0.000107 s
+Search time: 0.004004 s
+Average steps: 7.04
+
+Tree: Random
+Size: 255
+Trial: 5/5
+Insert time: 0.000125 s
+Search time: 0.004632 s
+Average steps: 8.52
+
+Tree: Skewed
+Size: 255
+Trial: 5/5
+Insert time: 0.001293 s
+Search time: 0.053800 s
+Average steps: 126.44
+
+Tree: Balanced
+Size: 1023
+Trial: 1/5
+Insert time: 0.000660 s
+Search time: 0.005155 s
+Average steps: 9.00
+
+Tree: Random
+Size: 1023
+Trial: 1/5
+Insert time: 0.000750 s
+Search time: 0.006984 s
+Average steps: 13.06
+
+Tree: Skewed
+Size: 1023
+Trial: 1/5
+Insert time: 0.020906 s
+Search time: 0.244168 s
+Average steps: 511.78
+
+Tree: Balanced
+Size: 1023
+Trial: 2/5
+Insert time: 0.000586 s
+Search time: 0.005134 s
+Average steps: 9.01
+
+Tree: Random
+Size: 1023
+Trial: 2/5
+Insert time: 0.000721 s
+Search time: 0.006605 s
+Average steps: 12.21
+
+Tree: Skewed
+Size: 1023
+Trial: 2/5
+Insert time: 0.020915 s
+Search time: 0.246035 s
+Average steps: 515.22
+
+Tree: Balanced
+Size: 1023
+Trial: 3/5
+Insert time: 0.000580 s
+Search time: 0.005110 s
+Average steps: 9.02
+
+Tree: Random
+Size: 1023
+Trial: 3/5
+Insert time: 0.001013 s
+Search time: 0.006329 s
+Average steps: 11.45
+
+Tree: Skewed
+Size: 1023
+Trial: 3/5
+Insert time: 0.020934 s
+Search time: 0.246798 s
+Average steps: 515.70
+
+Tree: Balanced
+Size: 1023
+Trial: 4/5
+Insert time: 0.000583 s
+Search time: 0.005149 s
+Average steps: 9.00
+
+Tree: Random
+Size: 1023
+Trial: 4/5
+Insert time: 0.000668 s
+Search time: 0.006136 s
+Average steps: 11.13
+
+Tree: Skewed
+Size: 1023
+Trial: 4/5
+Insert time: 0.020983 s
+Search time: 0.246597 s
+Average steps: 513.82
+
+Tree: Balanced
+Size: 1023
+Trial: 5/5
+Insert time: 0.000585 s
+Search time: 0.005159 s
+Average steps: 9.00
+
+Tree: Random
+Size: 1023
+Trial: 5/5
+Insert time: 0.000703 s
+Search time: 0.006481 s
+Average steps: 11.86
+
+Tree: Skewed
+Size: 1023
+Trial: 5/5
+Insert time: 0.020947 s
+Search time: 0.246002 s
+Average steps: 512.68
+
+Tree: Balanced
+Size: 4095
+Trial: 1/5
+Insert time: 0.003133 s
+Search time: 0.006226 s
+Average steps: 11.01
+
+Tree: Random
+Size: 4095
+Trial: 1/5
+Insert time: 0.003329 s
+Search time: 0.007877 s
+Average steps: 14.43
+
+Tree: Skewed
+Size: 4095
+Trial: 1/5
+Insert time: 0.335307 s
+Search time: 1.031049 s
+Average steps: 2051.41
+
+Tree: Balanced
+Size: 4095
+Trial: 2/5
+Insert time: 0.002697 s
+Search time: 0.006229 s
+Average steps: 11.02
+
+Tree: Random
+Size: 4095
+Trial: 2/5
+Insert time: 0.003360 s
+Search time: 0.007898 s
+Average steps: 14.46
+
+Tree: Skewed
+Size: 4095
+Trial: 2/5
+Insert time: 0.335195 s
+Search time: 1.030516 s
+Average steps: 2052.42
+
+Tree: Balanced
+Size: 4095
+Trial: 3/5
+Insert time: 0.002629 s
+Search time: 0.006218 s
+Average steps: 11.00
+
+Tree: Random
+Size: 4095
+Trial: 3/5
+Insert time: 0.003202 s
+Search time: 0.007420 s
+Average steps: 13.45
+
+Tree: Skewed
+Size: 4095
+Trial: 3/5
+Insert time: 0.335318 s
+Search time: 1.034445 s
+Average steps: 2059.38
+
+Tree: Balanced
+Size: 4095
+Trial: 4/5
+Insert time: 0.002627 s
+Search time: 0.006210 s
+Average steps: 11.00
+
+Tree: Random
+Size: 4095
+Trial: 4/5
+Insert time: 0.003455 s
+Search time: 0.007895 s
+Average steps: 14.47
+
+Tree: Skewed
+Size: 4095
+Trial: 4/5
+Insert time: 0.335277 s
+Search time: 1.038455 s
+Average steps: 2047.37
+
+Tree: Balanced
+Size: 4095
+Trial: 5/5
+Insert time: 0.002790 s
+Search time: 0.006229 s
+Average steps: 11.01
+
+Tree: Random
+Size: 4095
+Trial: 5/5
+Insert time: 0.003255 s
+Search time: 0.007700 s
+Average steps: 13.89
+
+Tree: Skewed
+Size: 4095
+Trial: 5/5
+Insert time: 0.335093 s
+Search time: 1.036042 s
+Average steps: 2060.60
+
+Tree: Balanced
+Size: 16383
+Trial: 1/5
+Insert time: 0.013612 s
+Search time: 0.008266 s
+Average steps: 13.00
+
+Tree: Random
+Size: 16383
+Trial: 1/5
+Insert time: 0.020088 s
+Search time: 0.010400 s
+Average steps: 17.41
+
+Tree: Skewed
+Size: 16383
+Trial: 1/5
+Insert time: 5.833350 s
+Search time: 4.490550 s
+Average steps: 8133.61
+
+Tree: Balanced
+Size: 16383
+Trial: 2/5
+Insert time: 0.012813 s
+Search time: 0.008299 s
+Average steps: 13.02
+
+Tree: Random
+Size: 16383
+Trial: 2/5
+Insert time: 0.018290 s
+Search time: 0.010864 s
+Average steps: 17.40
+
+Tree: Skewed
+Size: 16383
+Trial: 2/5
+Insert time: 5.850315 s
+Search time: 4.552565 s
+Average steps: 8205.20
+
+Tree: Balanced
+Size: 16383
+Trial: 3/5
+Insert time: 0.015880 s
+Search time: 0.008225 s
+Average steps: 12.98
+
+Tree: Random
+Size: 16383
+Trial: 3/5
+Insert time: 0.018515 s
+Search time: 0.010531 s
+Average steps: 17.46
+
+Tree: Skewed
+Size: 16383
+Trial: 3/5
+Insert time: 5.859205 s
+Search time: 4.553369 s
+Average steps: 8200.45
+
+Tree: Balanced
+Size: 16383
+Trial: 4/5
+Insert time: 0.012871 s
+Search time: 0.008547 s
+Average steps: 13.01
+
+Tree: Random
+Size: 16383
+Trial: 4/5
+Insert time: 0.017034 s
+Search time: 0.010140 s
+Average steps: 16.67
+
+Tree: Skewed
+Size: 16383
+Trial: 4/5
+Insert time: 5.864619 s
+Search time: 4.542771 s
+Average steps: 8173.28
+
+Tree: Balanced
+Size: 16383
+Trial: 5/5
+Insert time: 0.015180 s
+Search time: 0.008214 s
+Average steps: 13.01
+
+Tree: Random
+Size: 16383
+Trial: 5/5
+Insert time: 0.018471 s
+Search time: 0.010622 s
+Average steps: 17.58
+
+Tree: Skewed
+Size: 16383
+Trial: 5/5
+Insert time: 5.860588 s
+Search time: 4.541104 s
+Average steps: 8188.79
+
+Results saved to results/benchmark.csv

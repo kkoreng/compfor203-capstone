@@ -1,0 +1,47 @@
+Validation passed.
+Balanced total steps: 17
+Skewed total steps: 28
+
+Tree: Balanced
+Size: 127
+Trial: 1/1
+Insert time: 0.000118 s
+Search time: 0.000363 s
+Average steps: 6.09
+
+Tree: Random
+Size: 127
+Trial: 1/1
+Insert time: 0.000070 s
+Search time: 0.000478 s
+Average steps: 8.79
+
+Tree: Skewed
+Size: 127
+Trial: 1/1
+Insert time: 0.000329 s
+Search time: 0.002782 s
+Average steps: 64.60
+
+Tree: Balanced
+Size: 511
+Trial: 1/1
+Insert time: 0.000266 s
+Search time: 0.000464 s
+Average steps: 8.06
+
+Tree: Random
+Size: 511
+Trial: 1/1
+Insert time: 0.000283 s
+Search time: 0.000541 s
+Average steps: 9.66
+
+Tree: Skewed
+Size: 511
+Trial: 1/1
+Insert time: 0.005293 s
+Search time: 0.011814 s
+Average steps: 259.85
+
+Results saved to results/pilot.csv

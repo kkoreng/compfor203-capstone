@@ -1,0 +1,2 @@
+usage: main.py [-h] [--small]
+main.py: error: unrecognized arguments: --sizes 127 511 --queries 1000 --trials 1 --output results/pilot.csv

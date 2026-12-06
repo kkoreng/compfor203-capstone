@@ -1,0 +1,10 @@
+Job ID: 370852
+Cluster: greatlakes
+User/Group: heeryunc/heeryunc
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:01:01
+CPU Efficiency: 100.00% of 00:01:01 core-walltime
+Job Wall-clock time: 00:01:01
+Memory Utilized: 9.87 MB
+Memory Efficiency: 0.96% of 1.00 GB (1.00 GB/node)
