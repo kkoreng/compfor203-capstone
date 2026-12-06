@@ -6,7 +6,6 @@ from pathlib import Path
 
 from bst import BinarySearchTree
 
-
 def balanced_order(values):
     if not values:
         return []
