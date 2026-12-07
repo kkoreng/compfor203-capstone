@@ -53,6 +53,6 @@ python analyze.py
 
 The results show that the skewed BST requires substantially more time and search steps as the tree size increases.
 
-## AI Usage and Disclosure
+## AI Usage
 
 AI assistance was used during code development, debugging, testing, benchmark setup, analysis, and README drafting.
