@@ -1,6 +1,6 @@
 # Binary Search Tree Performance Analysis
 
-COMPFOR 203 - Capstone Project
+``📍 University of Michigan`` ``💻 COMPFOR 203 - Capstone Project``
 
 ## Overview
 
