@@ -41,15 +41,24 @@ sbatch run_job.sh
 
 ## Analysis and Results
 
-Generate the median results:
+Generate the median results and performance graphs:
 
 ```bash
 python analyze.py
+python graph.py
 ```
+
+### Data
 
 - [Benchmark data](results/benchmark.csv)
 - [Summary](results/summary.csv)
 - [SLURM resource usage](results/resource_usage.txt)
+
+### Graphs
+
+- [Insertion Time](results/figures/insertion_time.png)
+- [Search Time](results/figures/search_time.png)
+- [Average Search Steps](results/figures/average_search_steps.png)
 
 The results show that the skewed BST requires substantially more time and search steps as the tree size increases.
 
