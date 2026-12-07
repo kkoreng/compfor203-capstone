@@ -13,25 +13,27 @@ This project compares the insertion and search performance of binary search tree
 - Trials: 5 per configuration
 - Metrics: insertion time, search time, and average search steps
 - Platform: Great Lakes HPC (1 CPU, 1 GB memory)
+- Partition: standard
+- Pilot Job ID: 370851
+- Benchmark Job ID: 370852
 
 ## Running the Project
 
-Create the environment:
+Load the Mamba module and create the environment:
 
 ```bash
+module load mamba/py3.12
 mamba env create -f environment.yml
 mamba activate compfor203-capstone
 ```
 
-Run tests and benchmarks:
+Run tests:
 
 ```bash
 python -m pytest -v
-python main.py --small
-python main.py
 ```
 
-On Great Lakes, load the Mamba module and activate the environment, then submit the jobs:
+Submit SLURM jobs on Great Lakes:
 
 ```bash
 mkdir -p logs
@@ -68,9 +70,11 @@ while skewed BSTs scale poorly as the tree size increases.
 
 ### Data
 
+- [Pilot data](results/pilot.csv)
 - [Benchmark data](results/benchmark.csv)
 - [Summary](results/summary.csv)
 - [SLURM resource usage](results/resource_usage.txt)
+- [SLURM accounting](results/slurm_accounting.txt)
 
 ### Graphs
 
