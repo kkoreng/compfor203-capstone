@@ -47,6 +47,24 @@ Generate the median results and performance graphs:
 python analyze.py
 python graph.py
 ```
+### Key Results
+
+Performance comparison at 16,383 nodes (median of 5 trials):
+
+| Metric | Balanced | Random | Skewed |
+|---|---:|---:|---:|
+| Insertion Time (s) | 0.0136 | 0.0185 | 5.8592 |
+| Search Time (s) | 0.0083 | 0.0105 | 4.5428 |
+| Average Search Steps | 13.01 | 17.41 | 8188.79 |
+
+#### Performance Comparison (Skewed vs. Balanced)
+
+- Insertion Time: 5.859205 / 0.013612 ≈ 430×
+- Search Time: 4.542771 / 0.008266 ≈ 550×
+- Average Search Steps: 8188.7871 / 13.0075 ≈ 630×
+
+Balanced and random BSTs show relatively similar performance,
+while skewed BSTs scale poorly as the tree size increases.
 
 ### Data
 
@@ -59,8 +77,6 @@ python graph.py
 - [Insertion Time](results/figures/insertion_time.png)
 - [Search Time](results/figures/search_time.png)
 - [Average Search Steps](results/figures/average_search_steps.png)
-
-The results show that the skewed BST requires substantially more time and search steps as the tree size increases.
 
 ## AI Usage
 
