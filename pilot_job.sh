@@ -10,4 +10,10 @@
 #SBATCH --output=logs/%x-%j.out
 #SBATCH --error=logs/%x-%j.err
 
+set -e
+
+module load mamba/py3.12
+eval "$(mamba shell hook --shell bash)"
+mamba activate compfor203-capstone
+
 python main.py --small
